@@ -546,42 +546,6 @@
 
           <article class="project project-grid fade-up">
             <div class="project-media">
-              <img src="images/isales-1.png" alt="iSales screenshot" />
-              <img src="images/isales-2.png" alt="iSales screenshot" />
-              <div class="project-meta">
-                <span class="month">Jun – Jul 2026</span>
-                <h3>iSales — AI Voice Sales Trainer with Speech Emotion Recognition</h3>
-                <p><strong>Tech</strong>: Swift · FastAPI · Python · Whisper · LSTM · Qwen · Pocket TTS · Librosa · Scikit-learn</p>
-              </div>
-            </div>
-
-            <div class="project-content">
-
-              <p><strong>Problem</strong><br>
-                Sales training often lacks realistic, real-time conversation practice and personalized feedback, making it difficult to improve communication skills effectively.
-              </p>
-
-              <p><strong>Solution</strong><br>
-                An AI-powered voice sales trainer that combines speech-to-text, speech emotion recognition, LLM reasoning, and text-to-speech to simulate interactive customer conversations and provide personalized evaluations.
-              </p>
-
-              <p><b>My Contribution</b></p>
-              <ul>
-                <li>Benchmarked multiple Speech Emotion Recognition approaches and explored end-to-end SER pipelines.</li>
-                <li>Experimented with feature extraction techniques and model architectures to improve emotion classification.</li>
-                <li>Integrated the Speech Emotion Recognition module into the backend AI pipeline.</li>
-                <li>Evaluated model performance using Accuracy, Macro F1 Score, and confusion matrix analysis.</li>
-              </ul>
-
-              <p><b>Learning</b><br>
-                Learned that selecting feature extraction methods that align with the model architecture is critical for achieving robust Speech Emotion Recognition performance.
-              </p>
-
-            </div>
-          </article>
-
-          <article class="project project-grid fade-up">
-            <div class="project-media">
               <img src="images/agarscope.png" alt="AGARScope screenshot" />
               <div class="project-meta">
                 <span class="month">Jul – Aug 2026</span>
@@ -613,6 +577,42 @@
                 <p><b>Learning</b><br>
                   Learned that input resolution plays a critical role in detecting small bacterial colonies, as higher resolutions preserve more details and help the model distinguish small colonies from the background.
                 </p>
+            </div>
+          </article>
+
+          <article class="project project-grid fade-up">
+            <div class="project-media">
+              <img src="images/beraucast-1.png" alt="Berau-cast operational rainfall forecast dashboard" />
+              <div class="project-meta">
+                <span class="month">Sep - Dec 2026</span>
+                <h3>Berau-cast — AI Rainfall Forecasting for Mining Operations</h3>
+                <p><strong>Tech</strong>: Python · PyTorch · scikit-learn · BiLSTM · CNN-GRU · AWS Lambda · S3 · EventBridge · CloudFront · SwiftUI</p>
+              </div>
+            </div>
+
+            <div class="project-content">
+
+              <p><strong>Problem</strong><br>
+                Rainfall uncertainty across seven mining sites in Berau, East Kalimantan, makes it difficult for operational teams to plan daily activities and avoid unnecessary stoppages during dry conditions or unexpected rainfall.
+              </p>
+
+              <p><strong>Solution</strong><br>
+                Developed an AI-powered rainfall forecasting system combining Himawari-9 satellite observations and ECMWF numerical weather forecasts. The system provides 1–6-hour nowcasts and hourly forecasts for up to 168 hours, with site-level rainfall visualizations, operational alerts, and an integrated macOS dashboard.
+              </p>
+
+              <p><b>My Contribution</b></p>
+              <ul>
+                <li>Experimented with machine learning and deep learning architectures for rainfall forecasting, including PatchTST, TimeXer, and XGBoost, to evaluate approaches for short-term and multi-day predictions.</li>
+                <li>Performed exploratory data analysis (EDA), feature engineering, feature selection, and hyperparameter tuning to improve model development and rainfall forecasting performance.</li>
+                <li>Analyzed forecast performance against historical ombrometer observations, investigating rainfall detection, duration estimation, and heavy-rainfall prediction limitations.</li>
+                <li>Implemented AWS-based forecast delivery and automation using Lambda, S3, EventBridge, and CloudFront, supporting scheduled forecast updates and historical forecast archiving.</li>
+                <li>Integrated forecast outputs into a native SwiftUI macOS dashboard with seven-site rainfall heatmaps, hourly drill-downs, operational alerts, and periodic data refresh.</li>
+              </ul>
+
+              <p><b>Learning</b><br>
+                Learned that tropical rainfall data is highly imbalanced, with frequent zero-rainfall observations making extreme rainfall events difficult to capture. Increasing sample weights or applying specialized loss functions alone was insufficient, as these approaches could introduce systematic overestimation or underestimation. This highlighted the importance of balancing extreme-event detection with overall forecast calibration and understanding the underlying data distribution.
+              </p>
+
             </div>
           </article>
 
